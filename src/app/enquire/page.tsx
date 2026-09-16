@@ -6,14 +6,14 @@ import { JsonLd } from "@/components/JsonLd";
 import { NeedHelpCTA } from "@/components/NeedHelpCTA";
 import { PageHero } from "@/components/PageHero";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
-import { pageMetadata } from "@/lib/site";
+import { CONTACT_EMAIL, pageMetadata } from "@/lib/site";
 
 const path = "/enquire";
 
 export const metadata: Metadata = pageMetadata({
   title: "Enquire — Bar Harbor Shore Excursions, Maine",
   description:
-    "Enquire about shore excursions in Bar Harbor, Maine. Tell us your ship schedule — enquiry-only, no online booking yet.",
+    "Enquiry only — email hello@barharborshoreexcursions.com about Acadia, Cadillac Mountain, or whale watching for your Bar Harbor cruise day. No online checkout.",
   path,
 });
 
@@ -33,10 +33,23 @@ export default function EnquirePage() {
       <div className="mx-auto max-w-6xl px-4 py-10">
         <Breadcrumbs items={[{ name: "Home", href: "/" }, { name: "Enquire" }]} />
         <PageHero
-          eyebrow="Enquiry only — no online booking yet"
+          eyebrow="Enquiry only · no checkout"
           title="Enquire about Bar Harbor shore excursions"
-          subtitle="Tell us your ship, date, and hours ashore — we recommend Acadia tours with realistic return timing."
+          subtitle="No online checkout — email us with your ship, port date, and hours ashore. We help you choose Acadia or harbour options with realistic return timing."
         />
+
+        <div className="mt-6 rounded-xl border border-slate-200 bg-white p-5 sm:p-6">
+          <p className="text-sm text-slate-700">
+            Prefer to email directly?{" "}
+            <a
+              href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Bar Harbor shore excursion enquiry")}`}
+              className="font-semibold text-blue-800 hover:underline"
+            >
+              {CONTACT_EMAIL}
+            </a>
+          </p>
+        </div>
+
         <div className="mt-10 grid gap-10 lg:grid-cols-3">
           <div className="lg:col-span-2">
             <EnquiryForm />

@@ -1,0 +1,2 @@
+# Optional legacy .html → canonical trailing-slash paths (Cloudflare Pages)
+/*.html /:splat/ 301

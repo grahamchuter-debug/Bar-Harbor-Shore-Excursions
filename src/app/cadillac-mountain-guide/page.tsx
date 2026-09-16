@@ -11,9 +11,9 @@ import { pageMetadata } from "@/lib/site";
 const path = "/cadillac-mountain-guide";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Cadillac Mountain Guide — Bar Harbor Cruise Visitors",
+  title: "Cadillac Mountain Guide — From Bar Harbor Cruise Arrival",
   description:
-    "Cadillac Mountain guide for cruise passengers — summit access, weather, vehicle reservations, and realistic timing from Bar Harbor.",
+    "Cadillac Mountain from Bar Harbor for cruise passengers — summit access, vehicle reservations, weather, and realistic timing from the town pier.",
   path,
 });
 
@@ -51,19 +51,39 @@ export default function CadillacMountainGuidePage() {
               panoramas when fog lifts.
             </p>
             <p>
+              Plan roughly 15–20 minutes by road from the town pier / cruise tender
+              landing to the summit road, plus time for park entry and parking. Summit
+              weather is often cooler and windier than harbour level.
+            </p>
+          </GuideSection>
+          <GuideSection title="Access and reservations">
+            <p>
+              Vehicle reservations have applied to Cadillac summit access in recent
+              peak seasons. Organised shore excursions typically handle timed entry;
+              independent visitors should confirm current National Park Service rules
+              before renting a car. Fog can erase views — operators cannot guarantee
+              clear panoramas.
+            </p>
+            <p>
               For full port-day context including how much time you need, see{" "}
-              <Link href="/acadia-national-park-from-a-cruise-ship" className="text-blue-800 hover:underline">
+              <Link
+                href="/acadia-national-park-from-a-cruise-ship/"
+                className="text-blue-800 hover:underline"
+              >
                 visiting Acadia from a cruise ship
               </Link>
               . Cruise passengers asking about sunrise should read{" "}
               <Link
-                href="/cadillac-mountain-sunrise-vs-cruise-visit"
+                href="/cadillac-mountain-sunrise-vs-cruise-visit/"
                 className="text-blue-800 hover:underline"
               >
                 Cadillac sunrise vs cruise visit
               </Link>
               . Summit tours are listed in our{" "}
-              <Link href="/cadillac-mountain-shore-excursion" className="text-blue-800 hover:underline">
+              <Link
+                href="/cadillac-mountain-shore-excursion/"
+                className="text-blue-800 hover:underline"
+              >
                 Cadillac Mountain shore excursion
               </Link>{" "}
               guide.

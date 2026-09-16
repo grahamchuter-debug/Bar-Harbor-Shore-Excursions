@@ -12,9 +12,9 @@ import { pageMetadata } from "@/lib/site";
 const path = "/park-loop-road-guide";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Park Loop Road Guide — Acadia National Park, Bar Harbor",
+  title: "Park Loop Road from Bar Harbor — Acadia Cruise-Day Guide",
   description:
-    "Park Loop Road guide for cruise passengers — Thunder Hole, Sand Beach, Otter Cliff, Jordan Pond, driving tips, and realistic port-day itineraries.",
+    "Park Loop Road from Bar Harbor for cruise passengers — Thunder Hole, Sand Beach, Otter Cliff, Jordan Pond, driving tips, and realistic port-day routing.",
   path,
 });
 
@@ -46,21 +46,35 @@ export default function ParkLoopRoadGuidePage() {
               The 27-mile Park Loop Road links Acadia&apos;s most iconic coastal scenes —
               Thunder Hole, Sand Beach, Otter Cliff, and the Jordan Pond area. One-way
               sections and summer parking demand favour organised tours or early
-              independent starts.
+              independent starts from downtown Bar Harbor.
+            </p>
+          </GuideSection>
+          <GuideSection title="Cruise-day timing from Bar Harbor">
+            <p>
+              Allow roughly 15–25 minutes by road from the town pier / cruise tender
+              landing to common Park Loop entrances, plus tender time ashore. A
+              condensed highlight loop often fits a five-to-six-hour port call; a fuller
+              coastal circuit with photo stops prefers six or more hours and still needs
+              a 45–60 minute return buffer before all-aboard.
+            </p>
+            <p>
+              Independent drivers should expect summer parking pressure at Sand Beach
+              and Thunder Hole. Organised tours absorb routing and timed stops so you
+              can focus on views rather than lot hunting.
             </p>
           </GuideSection>
           <GuideSection title="Pairing with Cadillac Mountain">
             <p>
               Many cruise-day itineraries combine a partial loop with a{" "}
               <Link
-                href="/cadillac-mountain-guide"
+                href="/cadillac-mountain-guide/"
                 className="text-blue-800 hover:underline"
               >
                 Cadillac Mountain
               </Link>{" "}
               summit stop. Understand sunrise limitations via our{" "}
               <Link
-                href="/cadillac-mountain-sunrise-vs-cruise-visit"
+                href="/cadillac-mountain-sunrise-vs-cruise-visit/"
                 className="text-blue-800 hover:underline"
               >
                 sunrise vs cruise visit

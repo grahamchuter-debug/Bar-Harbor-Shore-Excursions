@@ -43,9 +43,9 @@ const faqs = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Visiting Acadia National Park From A Cruise Ship — Bar Harbor Guide",
+  title: "Acadia National Park from a Cruise Ship — Bar Harbor Port Day",
   description:
-    "Can you visit Acadia National Park from a cruise ship? Distance, timing, best sights, independent vs organised tours, and return-to-ship advice for Bar Harbor passengers.",
+    "Visit Acadia National Park from a Bar Harbor cruise ship — distance from the tender landing, timing, Cadillac and Park Loop highlights, and return-to-ship advice.",
   path,
 });
 

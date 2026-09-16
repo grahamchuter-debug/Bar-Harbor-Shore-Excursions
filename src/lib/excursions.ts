@@ -46,10 +46,10 @@ export const excursions: Excursion[] = [
     duration: "4–5 hours (typical organised tour)",
     fitness: "Easy",
     distanceFromTerminal:
-      "Acadia's Hulls Cove Visitor Center is roughly 3 miles northwest of the cruise pier; Park Loop Road entrances are 10–20 minutes by road from downtown Bar Harbor.",
+      "Acadia's Hulls Cove Visitor Center is roughly 3 miles northwest of the town pier / cruise tender landing; Park Loop Road entrances are 10–20 minutes by road from downtown Bar Harbor.",
     transferRequired: true,
     transferNote:
-      "Included on shore excursions. Independent visitors need taxi, rideshare, or the Island Explorer shuttle in season — not walkable to major park highlights from the pier.",
+      "Included on shore excursions. Independent visitors need taxi, rideshare, or the Island Explorer shuttle in season — not walkable to major park highlights from the cruise arrival point in town.",
     bestFor: [
       "First-time visitors wanting Acadia's greatest hits",
       "Photographers and coastal scenery lovers",
@@ -114,10 +114,10 @@ export const excursions: Excursion[] = [
     duration: "3.5–4.5 hours",
     fitness: "Easy",
     distanceFromTerminal:
-      "Cadillac Mountain summit road is roughly 5 miles from downtown Bar Harbor; about 15–20 minutes by road from the cruise pier.",
+      "Cadillac Mountain summit road is roughly 5 miles from downtown Bar Harbor; about 15–20 minutes by road from the town pier / cruise tender landing.",
     transferRequired: true,
     transferNote:
-      "Vehicle access required to the summit. Organised tours include timed reservation handling where required. Walking from the pier is not practical.",
+      "Vehicle access required to the summit. Organised tours include timed reservation handling where required. Walking from the cruise arrival point in town is not practical.",
     bestFor: [
       "Panoramic photography and first-time Acadia visitors",
       "Passengers with five or more hours ashore",
@@ -185,7 +185,7 @@ export const excursions: Excursion[] = [
       "Whale-watch piers are in downtown Bar Harbor, often within a 5–15 minute walk from the cruise tender landing or town pier.",
     transferRequired: false,
     transferNote:
-      "Walking from most Bar Harbor berths is straightforward. Coach tours that combine whale watching with Acadia include pier pickup.",
+      "Walking from most cruise tender landings and the town pier is straightforward. Coach tours that combine whale watching with Acadia include pier pickup.",
     bestFor: [
       "Wildlife enthusiasts and families",
       "Passengers who have already seen Acadia on a prior visit",
@@ -215,7 +215,7 @@ export const excursions: Excursion[] = [
       "Gulf of Maine whale habitat",
       "Frenchman Bay and island scenery from the water",
       "Naturalist-led commentary",
-      "Walkable pier access from downtown berths",
+      "Walkable pier access from cruise tender landings",
     ],
     faqs: [
       {
@@ -250,7 +250,7 @@ export const excursions: Excursion[] = [
     duration: "2–3 hours",
     fitness: "Easy",
     distanceFromTerminal:
-      "Downtown Bar Harbor begins at the harbour's edge — often a 5–15 minute walk from tender landings or adjacent to town pier berths.",
+      "Downtown Bar Harbor begins at the harbour's edge — often a 5–15 minute walk from cruise tender landings or the town pier.",
     transferRequired: false,
     transferNote:
       "Most village highlights are walkable. Guided village tours may use short coach loops for mobility access.",
@@ -299,7 +299,7 @@ export const excursions: Excursion[] = [
       {
         question: "Where do cruise tenders land?",
         answer:
-          "Tender boats typically land at the town pier or nearby harbourfront — see our Bar Harbor cruise port guide for berth-specific detail.",
+          "Tender boats typically land at the town pier or nearby harbourfront — see our Bar Harbor cruise port guide for landing-point detail. Arrangements vary by ship and day.",
       },
     ],
     relatedSlugs: [

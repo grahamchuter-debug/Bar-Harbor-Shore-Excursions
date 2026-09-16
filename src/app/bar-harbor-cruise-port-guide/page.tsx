@@ -11,9 +11,9 @@ import { pageMetadata } from "@/lib/site";
 const path = "/bar-harbor-cruise-port-guide";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Bar Harbor Cruise Port Guide — Tenders, Walking & Acadia Access",
+  title: "Bar Harbor Cruise Port Guide — Tender Landing & Town Pier",
   description:
-    "Bar Harbor cruise port guide — where ships dock and tender, walking distances, taxis, weather, and access to Acadia National Park.",
+    "Bar Harbor cruise port guide — most large ships anchor and tender to the town pier, walking distances downtown, taxis to Acadia, and return-to-ship timing.",
   path,
 });
 
@@ -46,20 +46,39 @@ export default function BarHarborCruisePortGuidePage() {
           <GuideSection title="Where ships arrive">
             <p>
               Most large cruise ships anchor in Frenchman Bay and tender passengers to
-              the Bar Harbor town pier. Smaller vessels may dock at the harbourfront.
+              the Bar Harbor town pier. Smaller vessels may dock at the harbourfront on
+              some calls. Arrangements vary by ship and day — do not assume every
+              sailing tenders, and do not assume every sailing docks.
+            </p>
+            <p>
               Downtown shops, the Shore Path, and whale-watch piers are walkable from
-              typical tender landings.
+              typical tender landings. Build buffer for tender queues on busy summer
+              mornings and afternoons.
+            </p>
+          </GuideSection>
+          <GuideSection title="Getting around from the town pier">
+            <p>
+              From the cruise arrival point in town you can walk Main Street, Agamont
+              Park, and the Shore Path without a vehicle. Taxis and rideshares serve
+              Hulls Cove and Park Loop Road entrances; Island Explorer shuttle service
+              runs seasonally. Organised shore excursions typically include pickup near
+              the tender landing.
             </p>
           </GuideSection>
           <GuideSection title="Reaching Acadia">
             <p>
               Acadia National Park is minutes by road but not walkable to major
-              highlights from the pier. Organised shore excursions are the most
-              reliable option for cruise passengers. Read our full{" "}
-              <Link href="/acadia-national-park-from-a-cruise-ship" className="text-blue-800 hover:underline">
+              highlights from the town pier. Organised shore excursions are the most
+              reliable option for cruise passengers with fixed all-aboard times. Read
+              our full{" "}
+              <Link
+                href="/acadia-national-park-from-a-cruise-ship/"
+                className="text-blue-800 hover:underline"
+              >
                 Acadia from a cruise ship
               </Link>{" "}
-              guide for distance, timing, and excursion advice.
+              guide for distance, timing, and excursion advice — and keep 45–60 minutes
+              before all-aboard for tender lines and harbour traffic.
             </p>
           </GuideSection>
           <NeedHelpCTA />

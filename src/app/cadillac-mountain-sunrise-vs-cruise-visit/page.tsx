@@ -38,9 +38,9 @@ const faqs = [
 ];
 
 export const metadata: Metadata = pageMetadata({
-  title: "Cadillac Mountain Sunrise vs A Cruise Visit — Bar Harbor Guide",
+  title: "Cadillac Mountain Sunrise vs Cruise Visit — Realistic Port-Day Trade-Off",
   description:
-    "Honest guide for cruise passengers — can you see Cadillac Mountain sunrise from a cruise ship, what you can realistically experience, photography tips, and best ways to visit Acadia's summit.",
+    "Cadillac Mountain sunrise vs a cruise visit from Bar Harbor — why dawn rarely works on tender schedules, what daytime summit stops deliver, and realistic Acadia trade-offs.",
   path,
 });
 

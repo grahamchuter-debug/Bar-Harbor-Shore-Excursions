@@ -4,9 +4,9 @@ cd "$(dirname "$0")"
 if [[ ! -f node_modules/.bin/wrangler ]]; then npm install; fi
 echo "Building Bar Harbor Shore Excursions..."
 npm run build
-echo "Deploying to Cloudflare..."
-npx wrangler deploy
+echo "Deploying to Cloudflare Pages..."
+npx wrangler pages deploy out --project-name=bar-harbor-shore-excursions
 echo ""
-echo "Done. If barharborshoreexcursions.com still shows 404:"
-echo "  Workers & Pages → bar-harbor-shore-excursions → Settings → Domains"
-echo "  → Add barharborshoreexcursions.com and www.barharborshoreexcursions.com"
+echo "Done. Production origin is Cloudflare Pages (not Workers)."
+echo "  Project: bar-harbor-shore-excursions"
+echo "  Domains: barharborshoreexcursions.com / www"
